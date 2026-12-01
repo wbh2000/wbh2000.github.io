@@ -1,0 +1,33 @@
+[site]
+title = "王炳翰"
+description = "北京大学医学部流行病与卫生统计学博士生，研究方向为基于深度学习的心血管疾病风险预测。"
+last_updated = "2026 年 12 月 1 日"
+
+[author]
+name = "王炳翰"
+title = "流行病与卫生统计学博士生"
+institution = "北京大学医学部公共卫生学院"
+
+[[navigation]]
+title = "首页"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "论文成果"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "科研项目"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "个人简历"
+type = "page"
+target = "cv"
+href = "/cv"

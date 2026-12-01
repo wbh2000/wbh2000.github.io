@@ -62,13 +62,17 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
 
     // Parse preview field (remove braces if present)
     const preview = tags.preview?.replace(/[{}]/g, '');
-    const title = parseBibTeXInline(tags.title || 'Untitled');
+    const originalTitle = parseBibTeXInline(tags.title || 'Untitled');
+    const chineseTitle = tags.title_zh ? parseBibTeXInline(tags.title_zh) : undefined;
+    const showChineseTitle = locale === 'zh' && chineseTitle;
+    const title = showChineseTitle || originalTitle;
 
     // Create publication object
     const publication: Publication = {
       id: entry.citationKey || tags.id || `pub-${Date.now()}-${index}`,
       title: title.plainText || 'Untitled',
       titleNodes: title.nodes,
+      alternateTitle: showChineseTitle ? originalTitle.plainText : chineseTitle?.plainText,
       authors,
       year,
       month: monthMapping[tags.month?.toLowerCase()] ? String(month) : tags.month,
@@ -88,12 +92,12 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       url: tags.url,
       code: tags.code,
       abstract: cleanBibTeXString(tags.abstract),
-      description: cleanBibTeXString(tags.description || tags.note),
+      description: cleanBibTeXString((locale === 'zh' ? tags.description_zh : undefined) || tags.description || tags.note),
       selected,
       preview,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'title_zh', 'description_zh']),
     };
 
     // Clean up undefined fields

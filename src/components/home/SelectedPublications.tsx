@@ -66,9 +66,9 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             </p>
                         )}
                         <div className="flex flex-wrap gap-4 mt-3 text-sm font-medium">
-                            {pub.url && <a className="underline underline-offset-4" href={pub.url}>{pub.type === "conference" ? "Conference presentation" : "Article"}</a>}
-                            {pub.doi && <a className="underline underline-offset-4" href={`https://doi.org/${pub.doi}`}>{pub.type === "conference" ? "Published abstract" : "Paper"}</a>}
-                            {pub.code && <a className="underline underline-offset-4" href={pub.code}>Code</a>}
+                            {pub.url && <a className="underline underline-offset-4" href={pub.url}>{pub.type === "conference" ? messages.publications.conferencePresentation : messages.publications.article}</a>}
+                            {pub.doi && <a className="underline underline-offset-4" href={`https://doi.org/${pub.doi}`}>{pub.type === "conference" ? messages.publications.publishedAbstract : messages.publications.paper}</a>}
+                            {pub.code && <a className="underline underline-offset-4" href={pub.code}>{messages.publications.code}</a>}
                         </div>
                     </motion.div>
                 ))}

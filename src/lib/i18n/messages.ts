@@ -5,6 +5,7 @@ export interface LocaleMessages {
   };
   navigation: {
     openMainMenu: string;
+    language: string;
   };
   theme: {
     system: string;
@@ -41,6 +42,11 @@ export interface LocaleMessages {
     abstract: string;
     bibtex: string;
     code: string;
+    article: string;
+    conferencePresentation: string;
+    publishedAbstract: string;
+    paper: string;
+    typeLabels: Record<string, string>;
   };
   footer: {
     lastUpdated: string;
@@ -55,6 +61,7 @@ const en: LocaleMessages = {
   },
   navigation: {
     openMainMenu: 'Open main menu',
+    language: 'Language',
   },
   theme: {
     system: 'System',
@@ -91,6 +98,11 @@ const en: LocaleMessages = {
     abstract: 'Abstract',
     bibtex: 'BibTeX',
     code: 'Code',
+    article: 'Article',
+    conferencePresentation: 'Conference presentation',
+    publishedAbstract: 'Published abstract',
+    paper: 'Paper',
+    typeLabels: {},
   },
   footer: {
     lastUpdated: 'Last updated',
@@ -105,6 +117,7 @@ const zh: LocaleMessages = {
   },
   navigation: {
     openMainMenu: '打开主菜单',
+    language: '语言',
   },
   theme: {
     system: '跟随系统',
@@ -141,6 +154,11 @@ const zh: LocaleMessages = {
     abstract: '摘要',
     bibtex: 'BibTeX',
     code: '代码',
+    article: '论文',
+    conferencePresentation: '大会报告',
+    publishedAbstract: '会议摘要',
+    paper: '论文',
+    typeLabels: { journal: '期刊论文', conference: '会议成果', workshop: '研讨会', 'book-chapter': '书籍章节', book: '专著', thesis: '学位论文', preprint: '预印本', patent: '专利', 'technical-report': '技术报告' },
   },
   footer: {
     lastUpdated: '最近更新',

@@ -1,0 +1,35 @@
+type = "card"
+title = "科研项目"
+
+[[items]]
+title = "TRACER"
+subtitle = "基于 Transformer 的心血管疾病风险预测"
+date = "2025"
+content = """
+我们利用 CHERRY 队列 213,973 名参与者的纵向电子健康记录，开发并评估了一个预测未来五年心血管疾病风险的 Transformer 模型。我以第一作者身份在 ESC Congress 2025 报告了这项研究。
+
+[大会报告](https://esc365.escardio.org/presentation/309063) · [European Heart Journal 会议摘要](https://doi.org/10.1093/eurheartj/ehaf784.3490)
+"""
+
+[[items]]
+title = "老年人功能损害的进展轨迹"
+subtitle = "纵向队列分析"
+content = """
+我整理了美国健康与退休研究（HRS）的 20 年随访数据，使用 Cox 回归和竞争风险模型分析功能损害的发生、共存与进展，并绘制进展轨迹。
+
+[iScience 论文](https://doi.org/10.1016/j.isci.2023.108368)
+"""
+
+[[items]]
+title = "营养素摄入模式与痴呆风险"
+subtitle = "本科毕业论文"
+content = """
+我通过暴露组关联分析筛查了 199 项营养素摄入指标，利用机器学习识别与痴呆风险相关的摄入模式，并使用 SHAP 解释模型结果。
+"""
+
+[[items]]
+title = "头颈部 CT 影像分割"
+subtitle = "科研实习"
+content = """
+我参与了一项医学影像分割项目，使用 U-Net、ResUNet 和视觉 Transformer 等深度学习模型，对头颈部 CT 影像中的 45 个解剖结构进行分割。
+"""

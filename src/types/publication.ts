@@ -20,6 +20,7 @@ export interface Publication {
   id: string;
   title: string;
   titleNodes?: BibTeXInlineNode[];
+  alternateTitle?: string;
   authors: Author[];
   abstract?: string;
   journal?: string;

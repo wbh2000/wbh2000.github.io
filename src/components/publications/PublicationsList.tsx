@@ -45,12 +45,14 @@ export default function PublicationsList({ config, publications, embedded = fals
 
     // Filter publications
     const filteredPublications = useMemo(() => {
+        const query = searchQuery.trim().toLowerCase();
         return publications.filter(pub => {
             const matchesSearch =
-                pub.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                pub.authors.some(author => author.name.toLowerCase().includes(searchQuery.toLowerCase())) ||
-                pub.journal?.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                pub.conference?.toLowerCase().includes(searchQuery.toLowerCase());
+                pub.title.toLowerCase().includes(query) ||
+                pub.alternateTitle?.toLowerCase().includes(query) ||
+                pub.authors.some(author => author.name.toLowerCase().includes(query)) ||
+                pub.journal?.toLowerCase().includes(query) ||
+                pub.conference?.toLowerCase().includes(query);
 
             const matchesYear = selectedYear === 'all' || pub.year === selectedYear;
             const matchesType = selectedType === 'all' || pub.type === selectedType;
@@ -184,7 +186,7 @@ export default function PublicationsList({ config, publications, embedded = fals
                                                         : "bg-white dark:bg-neutral-800 text-neutral-600 hover:bg-neutral-100 dark:hover:bg-neutral-700"
                                                 )}
                                             >
-                                                {type.replace('-', ' ')}
+                                                {messages.publications.typeLabels[type] ?? type.replace('-', ' ')}
                                             </button>
                                         ))}
                                     </div>
@@ -267,7 +269,7 @@ export default function PublicationsList({ config, publications, embedded = fals
                                                 )}
                                                 {pub.url && (
                                                     <a href={pub.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-3 py-1 rounded-md text-sm font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-accent hover:text-white transition-colors">
-                                                        {pub.type === "conference" ? "Conference presentation" : "Article"}
+                                                        {pub.type === "conference" ? messages.publications.conferencePresentation : messages.publications.article}
                                                     </a>
                                                 )}
                                                 {pub.code && (

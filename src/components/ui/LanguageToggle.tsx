@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { LanguageIcon, ChevronDownIcon } from '@heroicons/react/24/outline';
 import { cn } from '@/lib/utils';
 import { useLocaleStore } from '@/lib/stores/localeStore';
+import { useMessages } from '@/lib/i18n/useMessages';
 import type { I18nRuntimeConfig } from '@/types/i18n';
 
 interface LanguageToggleProps {
@@ -13,6 +14,7 @@ interface LanguageToggleProps {
 
 export default function LanguageToggle({ i18n }: LanguageToggleProps) {
   const { locale, setLocale } = useLocaleStore();
+  const messages = useMessages();
   const [mounted, setMounted] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
@@ -50,7 +52,9 @@ export default function LanguageToggle({ i18n }: LanguageToggleProps) {
           'transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/50',
           'text-neutral-600 hover:text-primary dark:text-neutral-400 dark:hover:text-white'
         )}
-        title={currentLabel}
+        title={messages.navigation.language}
+        aria-label={messages.navigation.language + ' · ' + currentLabel}
+        aria-expanded={isOpen}
       >
         <LanguageIcon className="h-4 w-4" />
         <span className="text-xs font-medium">{currentLabel}</span>
@@ -85,7 +89,7 @@ export default function LanguageToggle({ i18n }: LanguageToggleProps) {
                     : 'text-neutral-700 dark:text-neutral-300'
                 )}
               >
-                <span>{i18n.labels[localeOption] || localeOption}</span>
+                <span lang={localeOption}>{i18n.labels[localeOption] || localeOption}</span>
                 <span className="text-xs opacity-70">{localeOption.toUpperCase()}</span>
               </button>
             ))}

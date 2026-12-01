@@ -1,0 +1,15 @@
+type = "publication"
+title = "论文成果"
+source = "publications.bib"
+
+[[groups]]
+title = "深度学习与心血管疾病风险预测"
+ids = ["wang2025tracer", "lu2026bioage"]
+
+[[groups]]
+title = "衰老"
+ids = ["chen2026arfis", "chen2023trajectories", "wang2023sensory", "chen2024mind", "wu2025dietaryfat", "zhou2023weight", "zhao2023minerals"]
+
+[[groups]]
+title = "流行病学研究"
+ids = ["wang2023covid", "li2023norovirus", "li2024coinfection", "guo2023rsv", "wang2023hpv"]

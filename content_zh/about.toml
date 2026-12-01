@@ -1,0 +1,22 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = [
+  "基于深度学习的心血管疾病风险预测",
+  "纵向电子健康记录",
+  "衰老流行病学"
+]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "关于我"
+
+[[sections]]
+id = "featured_publications"
+type = "publications"
+title = "代表成果"
+publication_ids = ["wang2025tracer", "lu2026bioage", "chen2026arfis"]
+limit = 3
