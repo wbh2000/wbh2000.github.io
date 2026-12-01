@@ -29,7 +29,7 @@ export default function SelectedPublications({ publications, title, enableOnePag
                     prefetch={true}
                     className="text-accent hover:text-accent-dark text-sm font-medium transition-all duration-200 rounded hover:bg-accent/10 hover:shadow-sm"
                 >
-                    {messages.home.viewAll} →
+                    {messages.home.viewAll}
                 </Link>
             </div>
             <div className="space-y-4">
@@ -58,13 +58,18 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             ))}
                         </p>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-2">
-                            {pub.journal || pub.conference}
+                            {pub.conference || pub.journal} · {pub.year}
                         </p>
                         {pub.description && (
                             <p className="text-sm text-neutral-500 dark:text-neutral-500 line-clamp-2">
                                 {pub.description}
                             </p>
                         )}
+                        <div className="flex flex-wrap gap-4 mt-3 text-sm font-medium">
+                            {pub.url && <a className="underline underline-offset-4" href={pub.url}>{pub.type === "conference" ? "Conference presentation" : "Article"}</a>}
+                            {pub.doi && <a className="underline underline-offset-4" href={`https://doi.org/${pub.doi}`}>{pub.type === "conference" ? "Published abstract" : "Paper"}</a>}
+                            {pub.code && <a className="underline underline-offset-4" href={pub.code}>Code</a>}
+                        </div>
                     </motion.div>
                 ))}
             </div>

@@ -1,26 +1,21 @@
 ## Education
 
-**The University of Example**, PhD in Natural Science, *2025 - Present*
-- Research focus: Mathematical Principles of Natural Philosophy
-- Supervisor: Prof. Advisor One and Dr. Advisor Two
+- **Peking University Health Science Center** · PhD student in Epidemiology and Biostatistics, School of Public Health · September 2024–present. Research focus in health data science.
+- **Zhejiang University** · Bachelor of Medicine in Preventive Medicine, five-year program · September 2019–June 2024.
 
-**The University of Example**, BSc in Natural Science, *2021 - 2025*
-- Graduated with First Class Honours
+## Selected honors
 
-## Experience
+- Outstanding Graduate of Zhejiang Province
+- Zhejiang Provincial Government Scholarship
+- Zhejiang University First-Class Scholarship
+- Eisai Scholarship (卫材奖学金)
 
-**Example Role**
-Company/Institution
-*2023 - 2024*
-- Description of key responsibilities and achievements.
-- Utilized skills to solve problems.
+## Selected field experience
 
-## Skills
+- **Cardiovascular risk management project, Yinzhou District, Ningbo.** Coordinated project progress and carried out field surveys.
+- **Zhoushan Center for Disease Control and Prevention.** Intern, July–August 2021. Assisted with public health surveillance.
+- **Zhejiang teacher health cohort.** Entered and cross-checked survey data.
 
-- **Programming:** Python, C++, MATLAB, LaTeX
-- **Data Analysis:** Pandas, NumPy, SciPy
-- **Languages:** English (Native), French (Fluent)
+## Methods and tools
 
-## Awards & Honors
-
-- **First Prize in Example Competition** - Committee of Example (*2024*)
+R, Python, longitudinal cohort and cross-sectional studies, Cox regression, competing-risk analysis, machine learning, and data visualization.

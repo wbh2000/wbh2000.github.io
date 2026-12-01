@@ -12,6 +12,7 @@ interface SectionConfig {
   title?: string;
   source?: string;
   filter?: string;
+  publication_ids?: string[];
   limit?: number;
   content?: string;
   publications?: Publication[];
@@ -40,9 +41,10 @@ function processSections(sections: SectionConfig[], locale?: string): SectionCon
       case 'publications': {
         const bibtex = getBibtexContent('publications.bib', locale);
         const allPubs = parseBibTeX(bibtex, locale);
-        const filteredPubs = section.filter === 'selected'
-          ? allPubs.filter((p) => p.selected)
-          : allPubs;
+        const papersById = new Map(allPubs.map((paper) => [paper.id, paper]));
+        const filteredPubs = section.publication_ids
+          ? section.publication_ids.flatMap((id) => papersById.get(id) ?? [])
+          : section.filter === 'selected' ? allPubs.filter((paper) => paper.selected) : allPubs;
         return {
           ...section,
           publications: filteredPubs.slice(0, section.limit || 5),

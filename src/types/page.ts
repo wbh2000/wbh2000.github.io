@@ -7,6 +7,7 @@ export interface BasePageConfig {
 export interface PublicationPageConfig extends BasePageConfig {
     type: 'publication';
     source: string;
+    groups?: Array<{ title: string; ids: string[] }>;
 }
 
 export interface TextPageConfig extends BasePageConfig {

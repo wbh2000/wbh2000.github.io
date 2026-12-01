@@ -1,0 +1,35 @@
+type = "card"
+title = "Research Projects"
+
+[[items]]
+title = "TRACER"
+subtitle = "Transformer-based cardiovascular risk prediction"
+date = "2025"
+content = """
+We developed and evaluated a Transformer model that uses longitudinal electronic health records to estimate five-year cardiovascular disease risk. The study drew on 213,973 participants in the CHERRY cohort. I was first author and presenter at ESC Congress 2025.
+
+[ESC Congress presentation](https://esc365.escardio.org/presentation/309063) · [European Heart Journal conference abstract](https://doi.org/10.1093/eurheartj/ehaf784.3490)
+"""
+
+[[items]]
+title = "Trajectories of functional impairment in older adults"
+subtitle = "Longitudinal cohort analysis"
+content = """
+I prepared 20 years of Health and Retirement Study data, used Cox regression and competing-risk models to analyze how functional impairments developed and co-occurred, and visualized their trajectories.
+
+[iScience paper](https://doi.org/10.1016/j.isci.2023.108368)
+"""
+
+[[items]]
+title = "Nutrient intake patterns and dementia risk"
+subtitle = "Undergraduate thesis"
+content = """
+I screened 199 nutrient intake measures in an exposure-wide association analysis, used machine learning to identify intake patterns associated with dementia risk, and applied SHAP to interpret the model.
+"""
+
+[[items]]
+title = "Head and neck CT segmentation"
+subtitle = "Research internship"
+content = """
+I worked on a deep learning project to segment 45 anatomical structures in head and neck CT scans using U-Net, ResUNet, and vision transformer models.
+"""

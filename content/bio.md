@@ -1,5 +1,3 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am a PhD student in Epidemiology and Biostatistics at the School of Public Health, Peking University Health Science Center. My current research focuses on developing and validating deep learning models for cardiovascular disease risk prediction using longitudinal electronic health records. I am particularly interested in whether the timing and sequence of clinical measurements can improve risk prediction.
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
-
-My current research focuses on investigating the mathematical principles of natural philosophy.
+I received my Bachelor of Medicine in Preventive Medicine from Zhejiang University, where I completed a five-year program from September 2019 to June 2024. My earlier research used population-based cohorts and national health surveys to study age-related functional impairment, cognitive health, and mortality.

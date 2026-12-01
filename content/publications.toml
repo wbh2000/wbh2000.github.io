@@ -1,4 +1,15 @@
 type = "publication"
 title = "Publications"
-description = "A collection of my research work."
 source = "publications.bib"
+
+[[groups]]
+title = "Deep Learning and Cardiovascular Risk Prediction"
+ids = ["wang2025tracer", "lu2026bioage"]
+
+[[groups]]
+title = "Aging"
+ids = ["chen2026arfis", "chen2023trajectories", "wang2023sensory", "chen2024mind", "wu2025dietaryfat", "zhou2023weight", "zhao2023minerals"]
+
+[[groups]]
+title = "Epidemiological Research"
+ids = ["wang2023covid", "li2023norovirus", "li2024coinfection", "guo2023rsv", "wang2023hpv"]

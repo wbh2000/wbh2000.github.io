@@ -6,6 +6,7 @@ import Image from 'next/image';
 import {
     EnvelopeIcon,
     AcademicCapIcon,
+    BookOpenIcon,
     HeartIcon,
     MapPinIcon
 } from '@heroicons/react/24/outline';
@@ -97,6 +98,11 @@ export default function Profile({ author, social, features, researchInterests }:
             href: social.github,
             icon: Github,
         }] : []),
+        ...(social.researchgate ? [{
+            name: 'ResearchGate',
+            href: social.researchgate,
+            icon: BookOpenIcon,
+        }] : []),
         ...(social.linkedin ? [{
             name: 'LinkedIn',
             href: social.linkedin,
@@ -112,7 +118,7 @@ export default function Profile({ author, social, features, researchInterests }:
             className="sticky top-8"
         >
             {/* Profile Image */}
-            <div className="w-64 h-64 mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-105">
+            {author.avatar && <div className="w-64 h-64 mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-105">
                 <Image
                     src={author.avatar}
                     alt={author.name}
@@ -121,7 +127,7 @@ export default function Profile({ author, social, features, researchInterests }:
                     className="w-full h-full object-cover object-[32%_center]"
                     priority
                 />
-            </div>
+            </div>}
 
             {/* Name and Title */}
             <div className="text-center mb-6">
